@@ -1,0 +1,26 @@
+{
+    "model_name": "Linear Regression",
+    "target": "gini",
+    "features": [
+        "median_household_income",
+        "log_population",
+        "median_age",
+        "per_capita_income",
+        "median_home_value",
+        "median_rent",
+        "average_household_size",
+        "poverty_rate",
+        "unemployment_rate",
+        "labor_participation_rate",
+        "bachelors_or_higher_rate",
+        "graduate_degree_rate",
+        "homeownership_rate",
+        "home_price_to_income",
+        "rent_to_income"
+    ],
+    "test_size": 0.2,
+    "random_state": 42,
+    "training_rows": 2506,
+    "testing_rows": 627,
+    "sklearn_version": "1.9.1"
+}
