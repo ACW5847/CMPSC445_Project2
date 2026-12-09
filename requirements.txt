@@ -1,4 +1,3 @@
-
 pandas
 numpy
 requests
@@ -6,3 +5,5 @@ matplotlib
 seaborn
 scikit-learn
 joblib
+streamlit
+plotly
